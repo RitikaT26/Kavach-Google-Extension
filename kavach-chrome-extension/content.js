@@ -1,0 +1,1 @@
+console.log("Kavach content script loaded");
